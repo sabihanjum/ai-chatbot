@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Technical Support Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>🤖 AI Technical Support Assistant</h1>
+                <p class="subtitle">RAG-Powered Documentation Chatbot</p>
+            </div>
+            <div class="status-indicator" id="statusIndicator">
+                <span class="status-dot"></span>
+                <span class="status-text">Ready</span>
+            </div>
+        </header>
+
+        <!-- Chat Container -->
+        <div class="chat-container" id="chatContainer">
+            <!-- Welcome Message -->
+            <div class="message assistant-message">
+                <div class="message-content">
+                    <p><strong>👋 Welcome!</strong></p>
+                    <p>I'm your AI Technical Support Assistant. I can help you with questions about our product documentation.</p>
+                    <p>Ask me anything about:</p>
+                    <ul>
+                        <li>Installation and setup</li>
+                        <li>Features and capabilities</li>
+                        <li>Troubleshooting common issues</li>
+                        <li>Best practices</li>
+                    </ul>
+                    <p><em>Try asking: "How do I install the product?" or "What features are available?"</em></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-container">
+            <form id="chatForm" class="chat-form">
+                <textarea 
+                    id="userInput" 
+                    class="chat-input" 
+                    placeholder="Type your question here... (Press Enter to send, Shift+Enter for new line)"
+                    rows="1"
+                ></textarea>
+                <button type="submit" class="send-button" id="sendButton">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </form>
+            <div class="input-hint">
+                Press <kbd>Enter</kbd> to send • <kbd>Shift + Enter</kbd> for new line
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
