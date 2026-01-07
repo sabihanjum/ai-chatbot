@@ -197,6 +197,6 @@ MIT License - Educational/Assessment Purpose
 
 ---
 
-**Developed by**: [Your Name]  
+**Developed by**: Sabiha Anjum
 **Date**: January 2026  
-**Contact**: [Your Email]
+
